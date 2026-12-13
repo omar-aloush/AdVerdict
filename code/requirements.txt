@@ -1,0 +1,6 @@
+numpy==2.5.5
+onnxruntime==1.32.0
+pillow==13.0.0
+tokenizers==0.23.3
+rapidocr-onnxruntime==1.4.4
+opencv-python==5.1.0.95

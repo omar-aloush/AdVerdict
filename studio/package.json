@@ -1,0 +1,39 @@
+{
+  "name": "studio",
+  "version": "3.0.0",
+  "description": "AdVerdict local decision studio",
+  "scripts": {
+    "test": ".venv/bin/python -m pytest -q",
+    "build": "tsc --noEmit && vite build",
+    "dev": "vite",
+    "start": ".venv/bin/python -m uvicorn server:app --host 127.0.0.1 --port 8765 --no-access-log",
+    "prebuild": "python3 prepare_catalog.py",
+    "predev": "python3 prepare_catalog.py"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/ibm-plex-sans": "^5.3.1",
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@radix-ui/react-slot": "^1.5.3",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "class-variance-authority": "^0.7.1",
+    "clsx": "^2.1.1",
+    "lucide-react": "^1.91.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.3",
+    "tailwind-merge": "^3.7.3",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "prettier": "^3.10.2"
+  }
+}

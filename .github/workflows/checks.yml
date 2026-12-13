@@ -1,0 +1,19 @@
+name: Source checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - run: python -m compileall -q code studio tools
+      - run: python tools/demo.py
+      - name: Reject generated or private files
+        run: |
+          if git ls-files | grep -E '(^|/)(dataset|node_modules|local|dist|\.models|agent-trace)/|(^|/)(log\.txt|output\.csv|\.env.*)$|\.(zip|jsonl|sqlite|onnx|mp4|pem)$'; then
+            exit 1
+          fi

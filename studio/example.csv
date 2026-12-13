@@ -1,0 +1,3 @@
+campaign,case_id,ad_id,region,as_of,budget,spend,outcomes,failures,reviewed,limit_pct,cap,eligible,objective,unit_value,reported_on,copy
+Cairo Coffee,launch_1,summer,Cairo,2026-12-12,300,120,25,2,50,6,200,true,cost_per_outcome,0,2026-12-11,Cold brew on the way
+Cairo Coffee,launch_1,classic,Giza,2026-12-12,300,95,18,3,40,6,140,true,cost_per_outcome,0,2026-12-12,Order before noon

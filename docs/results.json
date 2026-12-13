@@ -1,0 +1,29 @@
+{
+  "scope": "Local reproduction on Apple Silicon macOS, Python 3.13",
+  "hidden_score": null,
+  "batch": {
+    "requests": 500,
+    "campaigns": 30,
+    "internal_passes": 500,
+    "visual_review_flags": 11,
+    "hosted_inference_usd": 0,
+    "output_sha256": "3e36e7dc8f621ef72c0cba681e76ca5e469fe1bb71c83949c095357331354668"
+  },
+  "public_samples": {
+    "command": "python tools/check_samples.py",
+    "allocation_maps_and_balances_matched": 37,
+    "reference_metric_rows_matched": 270,
+    "proposal_presence_matches": 7,
+    "negative_controls": 30,
+    "false_proposals": 0
+  },
+  "media_sensitivity": {
+    "command": "python tools/measure_media.py",
+    "requests": 500,
+    "changed_allocations": 32,
+    "changed_balances": 28,
+    "only_full_funds": 28,
+    "only_ablated_funds": 0
+  },
+  "tests_passed": {"agent": 34, "studio": 15}
+}
